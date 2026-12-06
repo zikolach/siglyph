@@ -7,7 +7,7 @@ and this project uses semantic versioning while it remains pre-1.0.
 
 ## [Unreleased]
 
-## [0.14.1] - Prepared, not published
+## [0.14.1] - 2026-12-06
 
 ### Changed
 
@@ -16,6 +16,8 @@ and this project uses semantic versioning while it remains pre-1.0.
   Maven plugins and CI actions to their latest stable versions. Scala 3.10.1 and
   JDK 21 are unchanged. Keep Scala Native at 0.5.12 because 0.5.13 pipes test stdout,
   preventing the POSIX conformance suite from querying its PTY.
+- GitHub Releases include a Maven repository ZIP and SHA-256 checksum for token-free
+  dependency resolution. Maven Central publishing on tags is opt-in.
 
 ## [0.14.0] - 2026-11-22
 
@@ -520,7 +522,7 @@ Published and verified. See the [release record](docs/release-v0.13.0.md).
 - GitHub Actions CI, jar packaging, GitHub Packages publishing, and GitHub
   release artifacts.
 
-[Unreleased]: https://github.com/zikolach/siglyph/compare/v0.14.0...HEAD
+[Unreleased]: https://github.com/zikolach/siglyph/compare/v0.14.1...HEAD
 [0.14.1]: https://github.com/zikolach/siglyph/compare/v0.14.0...v0.14.1
 [0.14.0]: https://github.com/zikolach/siglyph/compare/v0.13.0...v0.14.0
 [0.13.0]: https://github.com/zikolach/siglyph/compare/v0.12.0...v0.13.0
