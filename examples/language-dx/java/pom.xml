@@ -4,7 +4,7 @@
   <properties><maven.compiler.release>21</maven.compiler.release><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding></properties>
   <dependencies><dependency><groupId>io.github.zikolach</groupId><artifactId>siglyph-terminal-jvm_3</artifactId><version>${siglyph.version}</version></dependency></dependencies>
   <build><sourceDirectory>${project.basedir}</sourceDirectory><plugins>
-    <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId><version>3.14.0</version></plugin>
-    <plugin><groupId>org.codehaus.mojo</groupId><artifactId>exec-maven-plugin</artifactId><version>3.5.0</version><configuration><mainClass>DxApp</mainClass></configuration></plugin>
+    <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId><version>3.16.0</version></plugin>
+    <plugin><groupId>org.codehaus.mojo</groupId><artifactId>exec-maven-plugin</artifactId><version>3.8.0</version><configuration><mainClass>DxApp</mainClass></configuration></plugin>
   </plugins></build>
 </project>

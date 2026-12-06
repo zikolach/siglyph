@@ -2,8 +2,8 @@
 //> using scala 3.10.1
 //> using dep io.github.zikolach::siglyph-core:0.13.0
 //> using dep io.github.zikolach::siglyph-terminal-jvm:0.13.0
-//> using dep com.github.plokhotnyuk.jsoniter-scala::jsoniter-scala-core:2.43.0
-//> using dep com.github.plokhotnyuk.jsoniter-scala::jsoniter-scala-macros:2.43.0
+//> using dep com.github.plokhotnyuk.jsoniter-scala::jsoniter-scala-core:2.45.0
+//> using dep com.github.plokhotnyuk.jsoniter-scala::jsoniter-scala-macros:2.45.0
 
 import java.net.URI
 import java.net.URLEncoder

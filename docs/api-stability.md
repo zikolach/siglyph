@@ -37,7 +37,7 @@ python3 scripts/check-compatibility.py --candidate 0.13.0-compat-local --reposit
 
 Prefer a fresh version suffix per candidate so resolver caches cannot hide changes. The runner uses actual artifacts—not project source roots—and explicitly selects its repositories. Baseline artifacts and compiler tooling always resolve from Maven Central; the candidate repository cannot shadow the baseline. It compiles baseline Scala/Java/Kotlin fixtures, runs those binaries against the candidate, compiles current fixtures against the candidate, and rebuilds Native consumers against both versions. A failure exits nonzero. `--skip-native` is an explicit incomplete check and is reported as such.
 
-Tools: Python 3, Coursier, Scala CLI, JDK 21 tools and the Kotlin compiler already used by repository tests (2.4.21). The checker resolves tool dependencies but adds no runtime dependency, compatibility plugin or hosted CI job.
+Tools: Python 3, Coursier, Scala CLI, JDK 21 tools and the Kotlin compiler already used by repository tests (2.5.0). The checker resolves tool dependencies but adds no runtime dependency, compatibility plugin or hosted CI job.
 
 ## Negative checks and drift
 

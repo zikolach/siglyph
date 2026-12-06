@@ -7,6 +7,16 @@ and this project uses semantic versioning while it remains pre-1.0.
 
 ## [Unreleased]
 
+## [0.14.1] - Prepared, not published
+
+### Changed
+
+- Update Mill to 1.4.1, Kotlin tooling to 2.5.0, Scalafix to
+  0.14.10, and jsoniter-scala in the Maven example to 2.45.0. Update the Java example
+  Maven plugins and CI actions to their latest stable versions. Scala 3.10.1 and
+  JDK 21 are unchanged. Keep Scala Native at 0.5.12 because 0.5.13 pipes test stdout,
+  preventing the POSIX conformance suite from querying its PTY.
+
 ## [0.14.0] - 2026-11-22
 
 MINOR feature release prepared locally; publication authorized, pending artifact verification.
@@ -511,6 +521,7 @@ Published and verified. See the [release record](docs/release-v0.13.0.md).
   release artifacts.
 
 [Unreleased]: https://github.com/zikolach/siglyph/compare/v0.14.0...HEAD
+[0.14.1]: https://github.com/zikolach/siglyph/compare/v0.14.0...v0.14.1
 [0.14.0]: https://github.com/zikolach/siglyph/compare/v0.13.0...v0.14.0
 [0.13.0]: https://github.com/zikolach/siglyph/compare/v0.12.0...v0.13.0
 [0.12.0]: https://github.com/zikolach/siglyph/compare/v0.11.0...v0.12.0
