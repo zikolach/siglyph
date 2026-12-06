@@ -19,7 +19,7 @@ scala-cli run examples/language-dx/scala/DxApp.scala --scala 3.10.1 --jvm 21 --d
 scala-cli run examples/language-dx/scala/DxInteractive.scala --scala 3.10.1 --jvm 21 --dependency io.github.zikolach::siglyph-terminal-jvm:0.13.0
 ```
 
-Maven uses JDK 21; Gradle requires a Kotlin-2.4.21-compatible installation and JDK toolchain resolution.
+Maven uses JDK 21; Gradle requires a Kotlin-2.5.0-compatible installation and JDK toolchain resolution.
 Neither build tool is downloaded by library tests. The artifact checker directly compiles/runs the exact
 same Java/Kotlin sources, including the optional DSL, with the pinned compiler versions.
 The build projects retain local-repository support for candidate development; use the published checker

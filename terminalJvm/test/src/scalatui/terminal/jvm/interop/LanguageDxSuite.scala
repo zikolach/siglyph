@@ -4,10 +4,14 @@ import java.nio.file.{Files, Path}
 import java.net.URLClassLoader
 import java.util.concurrent.TimeUnit
 import javax.tools.ToolProvider
+import scala.concurrent.duration.{Duration, DurationInt}
 import scala.jdk.CollectionConverters.*
 import scalatui.scheduling.ManualTaskScheduler
 
 final class LanguageDxSuite extends munit.FunSuite:
+  // Allow the Kotlin compiler subprocess to hit its own deadline and report diagnostics.
+  override def munitTimeout: Duration = 75.seconds
+
   private def root: Path =
     var path = Path.of(System.getProperty("user.dir")).toAbsolutePath
     while !Files.exists(path.resolve("build.mill")) && Option(path.getParent).nonEmpty do
